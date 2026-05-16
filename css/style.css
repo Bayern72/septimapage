@@ -1,0 +1,333 @@
+* { 
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+  --color-caja-2: #0466C8;
+  --color-caja-3: #135392;
+  --color-caja-4: #023E7D;
+  --color-caja-5: #002855;
+  --color-caja-6: #001845;
+  --color-caja-7: #001233;
+  --color-caja-8: #33415C;
+  --color-caja-9: #000000;
+  --color-caja-10: #7D8597;
+  --color-caja-11: #979DAC;
+  --color-caja-12: #1c7293;
+  --color-caja-13: #065a82;
+  --color-caja-14: #1b3b6f;
+  --color-caja-15: #21295c;
+  --color-texto: rgb(12, 11, 11);
+}
+
+body {
+    width: 100%;
+    background-color: rgb(24, 25, 27);
+    margin: 20px 0;
+    font-family: 'Figtree', sans-serif;
+}
+
+.container-fluid {
+    width: 100%;
+}
+
+.caja1 {
+    background-color: var(--color-caja-1);
+    width: 100%;
+    height: 360px;
+    padding: 0 !important;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.img-header {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.front {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja2 { 
+    background-color: var(--color-caja-2);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja2:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja3 { 
+    background-color: var(--color-caja-3);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja3:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja4 { 
+    background-color: var(--color-caja-4);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja4:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja5 { 
+    background-color: var(--color-caja-5);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja5:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja6 { 
+    background-color: var(--color-caja-6);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja6:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja7 { 
+    background-color: var(--color-caja-7);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja7:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja8 { 
+    background-color: var(--color-caja-8);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja8:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja9 { 
+    background-color: var(--color-caja-9);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja10 { 
+    background-color: var(--color-caja-10);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja10:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja11 { 
+    background-color: var(--color-caja-11);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja11:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja12 { 
+    background-color: var(--color-caja-12);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja12:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja13 { 
+    background-color: var(--color-caja-13);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja13:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja14 { 
+    background-color: var(--color-caja-14);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja14:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+.caja15 { 
+    background-color: var(--color-caja-15);
+    padding: 0 !important;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.8s ease-in-out;
+}
+
+.caja15:hover {
+    background-color: white;
+    cursor: pointer;
+    transition: 0.8s ease-in;
+    transition: 0.8s ease-in-out;
+}
+
+@media screen and (max-width: 991px) {
+    .caja2 {
+        border-radius: 20px 0px 0px 0px;
+    }
+    .caja3 {
+        border-radius: 0px 20px 0px 0px;
+    }
+    .caja15 {
+        border-radius: 0px 0px 20px 20px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .caja2 {
+        border-radius: 20px 0px 0px 0px;
+    }
+    .caja4 {
+        border-radius: 0px 20px 0px 0px;
+    }
+
+    .caja14 {
+        border-radius: 0px 0px 0px 20px;
+    }
+
+    .caja15 {
+        border-radius: 0px 0px 20px 0px;
+    }
+}
+
+@media screen and (max-width: 3000px) {
+    .caja2 {
+        border-radius: 20px 0px 0px 0px;
+    }
+    .caja6 {
+        border-radius: 0px 20px 0px 0px;
+    }
+
+    .caja14 {
+        border-radius: 0px 0px 0px 20px;
+    }
+
+    .caja15 {
+        border-radius: 0px 0px 20px 0px;
+    }
+}
